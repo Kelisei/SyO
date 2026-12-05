@@ -59,6 +59,12 @@ Resumen de **Sistemas y Organizaciones (SyO)** armado a partir del recorte de 96
 
 Material de estudio, no la verdad revelada ni documentación oficial. Puede tener simplificaciones y algún chiste malo. Si el docente dijo otra cosa en clase, gana el docente.
 
+## Material extra
+
+- [`material/RESUMEN_FINAL_PARTE_2.pdf`](material/RESUMEN_FINAL_PARTE_2.pdf) — resumen final parte 2 (5 páginas).
+- [`material/parciales/`](material/parciales/) — exámenes finales 2015/2023 y tema 1.
+- [`material/screenshots/`](material/screenshots/) — mapas de procesos, ETL/data warehouse y sistemas.
+
 ---
 
 Parte del [índice de la facultad](https://github.com/Kelisei/facultad).

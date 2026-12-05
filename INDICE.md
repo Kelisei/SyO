@@ -10,6 +10,12 @@
 - `Resumen_Cavernicola_SyO.pdf`
 - `assets/` — GIF
 
+## Material extra
+
+- `material/RESUMEN_FINAL_PARTE_2.pdf`
+- `material/parciales/` — finales 2015/2023 y tema 1
+- `material/screenshots/` — mapas y tablas
+
 ## Correlativas
 
 - `SI210` — Diseño de Bases de Datos — [DBD](https://github.com/Kelisei/DBD/blob/main/INDICE.md)
