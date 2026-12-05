@@ -4,17 +4,25 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Teoría
 
-- `00` a `10` — 11 secciones
-- `Resumen_Cavernicola_SyO.pdf`
-- `assets/` — GIF
+- [00 - Mapa de la materia](00_mapa_syo.md)
+- [01 - Organización y estructura](01_organizacion_estructura.md)
+- [02 - Sistemas y TGS](02_sistemas_tgs.md)
+- [03 - Complejidad](03_complejidad.md)
+- [04 - Gestión de procesos](04_gestion_procesos.md)
+- [05 - Análisis de procesos](05_analisis_procesos.md)
+- [06 - Medición e indicadores](06_medicion_indicadores.md)
+- [07 - Reglas de negocio](07_reglas_negocio.md)
+- [08 - Sistemas de información](08_sistemas_informacion.md)
+- [09 - BPM, SOA y calidad](09_bpm_soa_calidad.md)
+- [10 - Repaso de examen](10_repaso_examen.md)
+- [PDF compilado](Resumen_Cavernicola_SyO.pdf)
 
-## Material extra
+## Material útil
 
-- `material/RESUMEN_FINAL_PARTE_2.pdf`
-- `material/parciales/` — finales 2015/2023 y tema 1
-- `material/screenshots/` — mapas y tablas
+- [Resumen final parte 2](material/RESUMEN_FINAL_PARTE_2.pdf)
+- [Screenshots de procesos, ETL y data warehouse](material/screenshots/)
 
 ## Parciales
 
@@ -22,7 +30,6 @@
 - [Final tema 2, parte 2 (2023)](material/parciales/examen_final_tema_2_parte_2_2023.jpeg)
 - [Examen parte II, tema 1](material/parciales/Examen_Parte_II_Tema_1.pdf)
 - [Noviembre 2015](material/parciales/noviembre_2015.jpg)
-- [Resumen final parte 2](material/RESUMEN_FINAL_PARTE_2.pdf)
 
 ## Correlativas
 
