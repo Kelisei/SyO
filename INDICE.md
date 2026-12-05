@@ -16,6 +16,14 @@
 - `material/parciales/` — finales 2015/2023 y tema 1
 - `material/screenshots/` — mapas y tablas
 
+## Parciales
+
+- [Carpeta de parciales](material/parciales/)
+- [Final tema 2, parte 2 (2023)](material/parciales/examen_final_tema_2_parte_2_2023.jpeg)
+- [Examen parte II, tema 1](material/parciales/Examen_Parte_II_Tema_1.pdf)
+- [Noviembre 2015](material/parciales/noviembre_2015.jpg)
+- [Resumen final parte 2](material/RESUMEN_FINAL_PARTE_2.pdf)
+
 ## Correlativas
 
 - `SI210` — Diseño de Bases de Datos — [DBD](https://github.com/Kelisei/DBD/blob/main/INDICE.md)
