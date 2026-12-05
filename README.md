@@ -1,3 +1,8 @@
+<!-- plan-2021 -->
+> 📚 **Plan 2021 · Lic. en Sistemas** · `S0410` · 4.º año · 8.º semestre
+> [Índice del repo](INDICE.md) · [Índice central](https://github.com/Kelisei/facultad#plan-2021)
+<!-- /plan-2021 -->
+
 <p align="center">
   <img src="assets/syo-office.gif" width="360" alt="Cuando la organización es un sistema y vos sos la entrada">
 </p>
